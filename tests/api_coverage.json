@@ -1,0 +1,15 @@
+﻿{
+  "summary": {
+    "covered": 8,
+    "total": 10,
+    "rate": 0.8,
+    "description": "Public API surface covered by tests"
+  },
+  "files": {
+    "src/module.py": {
+      "covered": 3,
+      "total": 4,
+      "rate": 0.75
+    }
+  }
+}

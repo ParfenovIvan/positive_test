@@ -1,0 +1,169 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coverage Dashboard</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Локальный сервис покрытия</p>
+        <h1>Дашборд Cobertura отчётов</h1>
+        <p class="hero-text">Выберите demo-файлы или загрузите свои Cobertura XML. Итоговый отчёт будет сохранён в базе и сразу отобразится на панели.</p>
+      </div>
+      <div class="hero-note">Доступ ограничен локальным хостом</div>
+    </header>
+
+    <main class="page-content">
+      <section class="top-panel-grid">
+        <section class="card form-card">
+          <h2>Новый отчёт</h2>
+          <form id="report-form">
+            <label class="field">
+              <span>Название отчёта</span>
+              <input id="report-name" name="name" type="text" placeholder="Например, nightly regression" required />
+            </label>
+
+            <div class="field">
+              <span>Demo Cobertura XML</span>
+              <div id="samples" class="checkbox-grid"></div>
+            </div>
+
+            <label class="field">
+              <span>Загрузить свои XML</span>
+              <input id="report-files" name="files" type="file" accept=".xml" multiple />
+            </label>
+
+            <div class="field-group">
+              <label class="field">
+                <span>API coverage JSON</span>
+                <input id="api-coverage-file" type="file" accept=".json,application/json" />
+              </label>
+
+              <label class="field">
+                <span>Expertise JSON</span>
+                <input id="expertise-file" type="file" accept=".json,application/json" />
+              </label>
+
+              <label class="field">
+                <span>Test automation JSON</span>
+                <input id="test-automation-file" type="file" accept=".json,application/json" />
+              </label>
+            </div>
+
+            <button type="submit" class="primary-button">Собрать и сохранить отчёт</button>
+            <p id="form-status" class="status"></p>
+          </form>
+        </section>
+
+        <section class="card reports-card">
+          <div class="section-header">
+            <h2>Сохранённые отчёты</h2>
+            <button id="refresh-reports" class="secondary-button" type="button">Обновить</button>
+          </div>
+          <div id="reports-list" class="reports-list"></div>
+        </section>
+      </section>
+
+      <section class="card dashboard-card full-width-dashboard">
+        <div class="section-header">
+          <h2>Дашборд</h2>
+          <p id="dashboard-title" class="muted">Выберите отчёт слева или создайте новый</p>
+        </div>
+
+        <div class="dashboard-top">
+          <div class="section-header compact">
+            <div>
+              <h3>Сводные метрики</h3>
+              <p class="muted">Строки, ветвления, классы и методы</p>
+            </div>
+          </div>
+          <div id="summary-cards" class="summary-cards"></div>
+        </div>
+
+        <div class="dashboard-lower">
+          <div class="visual-grid single-visual-grid">
+            <section class="viz-card">
+              <div class="viz-card-head">
+                <h3>Распределение файлов</h3>
+                <p class="muted">Сколько файлов покрыто хорошо, средне или слабо</p>
+              </div>
+              <div id="distribution-chart" class="distribution-chart empty-state">Нет отчёта для анализа</div>
+            </section>
+          </div>
+
+          <section class="viz-card suite-comparison-card">
+            <div class="section-header compact">
+              <div>
+                <h3>Сравнение test suites</h3>
+                <p class="muted">Вклад каждого набора тестов и пересечения между ними</p>
+              </div>
+            </div>
+
+            <div id="suite-summary" class="suite-summary empty-state">После выбора отчёта здесь появится сравнение test suites</div>
+
+            <div class="table-card suite-table-card">
+              <div class="section-header compact">
+                <h3>Пересечение suites</h3>
+                <p class="muted">Общие и уникальные покрытые строки</p>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Left suite</th>
+                      <th>Right suite</th>
+                      <th>Shared lines</th>
+                      <th>Left only</th>
+                      <th>Right only</th>
+                      <th>Shared files</th>
+                    </tr>
+                  </thead>
+                  <tbody id="suite-pairs-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="viz-card file-bars-card">
+            <div class="section-header compact">
+              <div>
+                <h3>Файлы по line coverage</h3>
+                <p class="muted">Топ файлов по визуальной шкале покрытия</p>
+              </div>
+              <p id="files-count" class="muted"></p>
+            </div>
+            <div id="file-bars" class="file-bars empty-state">После выбора отчёта здесь появится сравнение файлов</div>
+          </section>
+
+          <div class="table-card lower-table-card">
+            <div class="section-header compact">
+              <h3>Файлы</h3>
+              <p class="muted">Табличное представление</p>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Файл</th>
+                    <th>Line</th>
+                    <th>Branch</th>
+                    <th>Classes</th>
+                    <th>Methods</th>
+                  </tr>
+                </thead>
+                <tbody id="files-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

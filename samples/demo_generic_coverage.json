@@ -1,0 +1,1023 @@
+{
+  "schema_version": "1.0",
+  "kind": "generic_coverage",
+  "inputs": [
+    {
+      "path": "samples\\pycobertura_cobertura.xml",
+      "format": "cobertura",
+      "label": "pycobertura_cobertura"
+    },
+    {
+      "path": "samples\\pycobertura_dummy_source1.xml",
+      "format": "cobertura",
+      "label": "pycobertura_dummy_source1"
+    },
+    {
+      "path": "samples\\pycobertura_dummy_source2.xml",
+      "format": "cobertura",
+      "label": "pycobertura_dummy_source2"
+    }
+  ],
+  "summary": {
+    "metrics": {
+      "line_coverage": {
+        "covered": 39,
+        "total": 50,
+        "rate": 0.78
+      },
+      "branch_coverage": {
+        "covered": 9,
+        "total": 12,
+        "rate": 0.75
+      },
+      "class_coverage": {
+        "covered": 7,
+        "total": 10,
+        "rate": 0.7
+      },
+      "method_coverage": {
+        "covered": 8,
+        "total": 8,
+        "rate": 1.0
+      },
+      "api_coverage": {
+        "covered": 14,
+        "total": 18,
+        "rate": 0.777778,
+        "description": "Demo API surface coverage imported alongside Cobertura results"
+      },
+      "expertise": {
+        "covered": 9,
+        "total": 12,
+        "rate": 0.75,
+        "description": "Demo expertise coverage: components with assigned domain experts"
+      },
+      "test_automation": {
+        "covered": 11,
+        "total": 13,
+        "rate": 0.846154,
+        "description": "Demo automated test coverage by component"
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "Main.java",
+      "metrics": {
+        "line_coverage": {
+          "covered": 15,
+          "total": 15,
+          "rate": 1.0
+        },
+        "branch_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "class_coverage": {
+          "covered": 2,
+          "total": 2,
+          "rate": 1.0
+        },
+        "method_coverage": {
+          "covered": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "api_coverage": {
+          "covered": 2,
+          "total": 2,
+          "rate": 1.0
+        },
+        "expertise": {
+          "covered": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "test_automation": {
+          "covered": 1,
+          "total": 1,
+          "rate": 1.0
+        }
+      },
+      "classes": [
+        {
+          "id": "Main",
+          "covered": true
+        },
+        {
+          "id": "Main$Helper",
+          "covered": true
+        }
+      ],
+      "methods": [
+        {
+          "id": "Main$Helper::help([Ljava/lang/String;)V",
+          "covered": true
+        },
+        {
+          "id": "Main::<init>()V",
+          "covered": true
+        },
+        {
+          "id": "Main::doSearch()V",
+          "covered": true
+        },
+        {
+          "id": "Main::main([Ljava/lang/String;)V",
+          "covered": true
+        }
+      ],
+      "lines": [
+        {
+          "line": 10,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 16,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 17,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 18,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 19,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 23,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 25,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 26,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 28,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 29,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 30,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 31,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 32,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 33,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 34,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        }
+      ]
+    },
+    {
+      "path": "dummy/__init__.py",
+      "metrics": {
+        "line_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "branch_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "class_coverage": {
+          "covered": 0,
+          "total": 1,
+          "rate": 0.0
+        },
+        "method_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        }
+      },
+      "classes": [
+        {
+          "id": "dummy/__init__",
+          "covered": false
+        }
+      ],
+      "methods": [],
+      "lines": []
+    },
+    {
+      "path": "dummy/dummy.py",
+      "metrics": {
+        "line_coverage": {
+          "covered": 5,
+          "total": 5,
+          "rate": 1.0
+        },
+        "branch_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "class_coverage": {
+          "covered": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "method_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "api_coverage": {
+          "covered": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "expertise": {
+          "covered": 2,
+          "total": 2,
+          "rate": 1.0
+        },
+        "test_automation": {
+          "covered": 2,
+          "total": 2,
+          "rate": 1.0
+        }
+      },
+      "classes": [
+        {
+          "id": "dummy/dummy",
+          "covered": true
+        }
+      ],
+      "methods": [],
+      "lines": [
+        {
+          "line": 1,
+          "hits": 1,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 2,
+          "hits": 1,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 4,
+          "hits": 1,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 5,
+          "hits": 1,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 6,
+          "hits": 1,
+          "covered": true,
+          "branches": null
+        }
+      ]
+    },
+    {
+      "path": "dummy/dummy2.py",
+      "metrics": {
+        "line_coverage": {
+          "covered": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "branch_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "class_coverage": {
+          "covered": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "method_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "api_coverage": {
+          "covered": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "test_automation": {
+          "covered": 2,
+          "total": 2,
+          "rate": 1.0
+        }
+      },
+      "classes": [
+        {
+          "id": "dummy/dummy2",
+          "covered": true
+        }
+      ],
+      "methods": [],
+      "lines": [
+        {
+          "line": 1,
+          "hits": 1,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 2,
+          "hits": 1,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 4,
+          "hits": 1,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 5,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        }
+      ]
+    },
+    {
+      "path": "dummy/dummy3.py",
+      "metrics": {
+        "line_coverage": {
+          "covered": 0,
+          "total": 2,
+          "rate": 0.0
+        },
+        "branch_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "class_coverage": {
+          "covered": 0,
+          "total": 1,
+          "rate": 0.0
+        },
+        "method_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "expertise": {
+          "covered": 0,
+          "total": 1,
+          "rate": 0.0
+        },
+        "test_automation": {
+          "covered": 0,
+          "total": 1,
+          "rate": 0.0
+        }
+      },
+      "classes": [
+        {
+          "id": "dummy/dummy3",
+          "covered": false
+        }
+      ],
+      "methods": [],
+      "lines": [
+        {
+          "line": 1,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        },
+        {
+          "line": 2,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        }
+      ]
+    },
+    {
+      "path": "dummy/dummy4.py",
+      "metrics": {
+        "line_coverage": {
+          "covered": 0,
+          "total": 5,
+          "rate": 0.0
+        },
+        "branch_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "class_coverage": {
+          "covered": 0,
+          "total": 1,
+          "rate": 0.0
+        },
+        "method_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "expertise": {
+          "covered": 0,
+          "total": 1,
+          "rate": 0.0
+        },
+        "test_automation": {
+          "covered": 0,
+          "total": 1,
+          "rate": 0.0
+        }
+      },
+      "classes": [
+        {
+          "id": "dummy/dummy4",
+          "covered": false
+        }
+      ],
+      "methods": [],
+      "lines": [
+        {
+          "line": 1,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        },
+        {
+          "line": 2,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        },
+        {
+          "line": 4,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        },
+        {
+          "line": 5,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        },
+        {
+          "line": 6,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        }
+      ]
+    },
+    {
+      "path": "search/BinarySearch.java",
+      "metrics": {
+        "line_coverage": {
+          "covered": 11,
+          "total": 12,
+          "rate": 0.916667
+        },
+        "branch_coverage": {
+          "covered": 5,
+          "total": 6,
+          "rate": 0.833333
+        },
+        "class_coverage": {
+          "covered": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "method_coverage": {
+          "covered": 2,
+          "total": 2,
+          "rate": 1.0
+        },
+        "api_coverage": {
+          "covered": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "expertise": {
+          "covered": 2,
+          "total": 3,
+          "rate": 0.666667
+        },
+        "test_automation": {
+          "covered": 2,
+          "total": 2,
+          "rate": 1.0
+        }
+      },
+      "classes": [
+        {
+          "id": "search.BinarySearch",
+          "covered": true
+        }
+      ],
+      "methods": [
+        {
+          "id": "search.BinarySearch::<init>()V",
+          "covered": true
+        },
+        {
+          "id": "search.BinarySearch::find([II)I",
+          "covered": true
+        }
+      ],
+      "lines": [
+        {
+          "line": 12,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 16,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 18,
+          "hits": 12,
+          "covered": true,
+          "branches": {
+            "covered": 2,
+            "total": 2,
+            "rate": 1.0,
+            "conditions": [
+              {
+                "id": "0",
+                "covered": true,
+                "coverage": "100%"
+              }
+            ]
+          }
+        },
+        {
+          "line": 20,
+          "hits": 9,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 21,
+          "hits": 9,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 23,
+          "hits": 9,
+          "covered": true,
+          "branches": {
+            "covered": 1,
+            "total": 2,
+            "rate": 0.5,
+            "conditions": [
+              {
+                "id": "0",
+                "covered": true,
+                "coverage": "50%"
+              }
+            ]
+          }
+        },
+        {
+          "line": 24,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        },
+        {
+          "line": 25,
+          "hits": 9,
+          "covered": true,
+          "branches": {
+            "covered": 2,
+            "total": 2,
+            "rate": 1.0,
+            "conditions": [
+              {
+                "id": "0",
+                "covered": true,
+                "coverage": "100%"
+              }
+            ]
+          }
+        },
+        {
+          "line": 26,
+          "hits": 6,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 28,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 29,
+          "hits": 9,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 31,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        }
+      ]
+    },
+    {
+      "path": "search/ISortedArraySearch.java",
+      "metrics": {
+        "line_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "branch_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        },
+        "class_coverage": {
+          "covered": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "method_coverage": {
+          "covered": 0,
+          "total": 0,
+          "rate": null
+        }
+      },
+      "classes": [
+        {
+          "id": "search.ISortedArraySearch",
+          "covered": true
+        }
+      ],
+      "methods": [],
+      "lines": []
+    },
+    {
+      "path": "search/LinearSearch.java",
+      "metrics": {
+        "line_coverage": {
+          "covered": 5,
+          "total": 7,
+          "rate": 0.714286
+        },
+        "branch_coverage": {
+          "covered": 4,
+          "total": 6,
+          "rate": 0.666667
+        },
+        "class_coverage": {
+          "covered": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "method_coverage": {
+          "covered": 2,
+          "total": 2,
+          "rate": 1.0
+        },
+        "api_coverage": {
+          "covered": 2,
+          "total": 4,
+          "rate": 0.5
+        },
+        "expertise": {
+          "covered": 1,
+          "total": 2,
+          "rate": 0.5
+        },
+        "test_automation": {
+          "covered": 1,
+          "total": 2,
+          "rate": 0.5
+        }
+      },
+      "classes": [
+        {
+          "id": "search.LinearSearch",
+          "covered": true
+        }
+      ],
+      "methods": [
+        {
+          "id": "search.LinearSearch::<init>()V",
+          "covered": true
+        },
+        {
+          "id": "search.LinearSearch::find([II)I",
+          "covered": true
+        }
+      ],
+      "lines": [
+        {
+          "line": 9,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 13,
+          "hits": 9,
+          "covered": true,
+          "branches": {
+            "covered": 1,
+            "total": 2,
+            "rate": 0.5,
+            "conditions": [
+              {
+                "id": "0",
+                "covered": true,
+                "coverage": "50%"
+              }
+            ]
+          }
+        },
+        {
+          "line": 15,
+          "hits": 9,
+          "covered": true,
+          "branches": {
+            "covered": 2,
+            "total": 2,
+            "rate": 1.0,
+            "conditions": [
+              {
+                "id": "0",
+                "covered": true,
+                "coverage": "100%"
+              }
+            ]
+          }
+        },
+        {
+          "line": 16,
+          "hits": 3,
+          "covered": true,
+          "branches": null
+        },
+        {
+          "line": 17,
+          "hits": 6,
+          "covered": true,
+          "branches": {
+            "covered": 1,
+            "total": 2,
+            "rate": 0.5,
+            "conditions": [
+              {
+                "id": "0",
+                "covered": true,
+                "coverage": "50%"
+              }
+            ]
+          }
+        },
+        {
+          "line": 19,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        },
+        {
+          "line": 24,
+          "hits": 0,
+          "covered": false,
+          "branches": null
+        }
+      ]
+    }
+  ],
+  "suite_comparison": {
+    "suites": [
+      {
+        "id": "pycobertura_cobertura",
+        "input": {
+          "path": "samples\\pycobertura_cobertura.xml",
+          "format": "cobertura",
+          "label": "pycobertura_cobertura"
+        },
+        "summary": {
+          "metrics": {
+            "line_coverage": {
+              "covered": 31,
+              "total": 34,
+              "rate": 0.911765
+            },
+            "branch_coverage": {
+              "covered": 9,
+              "total": 12,
+              "rate": 0.75
+            },
+            "class_coverage": {
+              "covered": 5,
+              "total": 5,
+              "rate": 1.0
+            },
+            "method_coverage": {
+              "covered": 8,
+              "total": 8,
+              "rate": 1.0
+            }
+          },
+          "files_total": 4,
+          "covered_files": 3
+        },
+        "contribution": {
+          "covered_files": 3,
+          "covered_lines": 31,
+          "covered_methods": 8,
+          "covered_classes": 5,
+          "exclusive_lines": 31,
+          "exclusive_files": 3
+        }
+      },
+      {
+        "id": "pycobertura_dummy_source1",
+        "input": {
+          "path": "samples\\pycobertura_dummy_source1.xml",
+          "format": "cobertura",
+          "label": "pycobertura_dummy_source1"
+        },
+        "summary": {
+          "metrics": {
+            "line_coverage": {
+              "covered": 5,
+              "total": 12,
+              "rate": 0.416667
+            },
+            "branch_coverage": {
+              "covered": 0,
+              "total": 0,
+              "rate": null
+            },
+            "class_coverage": {
+              "covered": 2,
+              "total": 4,
+              "rate": 0.5
+            },
+            "method_coverage": {
+              "covered": 0,
+              "total": 0,
+              "rate": null
+            }
+          },
+          "files_total": 4,
+          "covered_files": 2
+        },
+        "contribution": {
+          "covered_files": 2,
+          "covered_lines": 5,
+          "covered_methods": 0,
+          "covered_classes": 2,
+          "exclusive_lines": 0,
+          "exclusive_files": 0
+        }
+      },
+      {
+        "id": "pycobertura_dummy_source2",
+        "input": {
+          "path": "samples\\pycobertura_dummy_source2.xml",
+          "format": "cobertura",
+          "label": "pycobertura_dummy_source2"
+        },
+        "summary": {
+          "metrics": {
+            "line_coverage": {
+              "covered": 8,
+              "total": 11,
+              "rate": 0.727273
+            },
+            "branch_coverage": {
+              "covered": 0,
+              "total": 0,
+              "rate": null
+            },
+            "class_coverage": {
+              "covered": 2,
+              "total": 4,
+              "rate": 0.5
+            },
+            "method_coverage": {
+              "covered": 0,
+              "total": 0,
+              "rate": null
+            }
+          },
+          "files_total": 4,
+          "covered_files": 2
+        },
+        "contribution": {
+          "covered_files": 2,
+          "covered_lines": 8,
+          "covered_methods": 0,
+          "covered_classes": 2,
+          "exclusive_lines": 3,
+          "exclusive_files": 0
+        }
+      }
+    ],
+    "pairs": [
+      {
+        "left": "pycobertura_cobertura",
+        "right": "pycobertura_dummy_source1",
+        "shared_files": 0,
+        "shared_lines": 0,
+        "left_only_lines": 31,
+        "right_only_lines": 5,
+        "shared_methods": 0
+      },
+      {
+        "left": "pycobertura_cobertura",
+        "right": "pycobertura_dummy_source2",
+        "shared_files": 0,
+        "shared_lines": 0,
+        "left_only_lines": 31,
+        "right_only_lines": 8,
+        "shared_methods": 0
+      },
+      {
+        "left": "pycobertura_dummy_source1",
+        "right": "pycobertura_dummy_source2",
+        "shared_files": 2,
+        "shared_lines": 5,
+        "left_only_lines": 0,
+        "right_only_lines": 3,
+        "shared_methods": 0
+      }
+    ]
+  }
+}

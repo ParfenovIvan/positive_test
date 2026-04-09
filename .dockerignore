@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.venv/
+.env
+.tmp/
+postgres_data/
+tests/__pycache__/
+src/**/__pycache__/

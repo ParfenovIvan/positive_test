@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" ?>
+<coverage branch-rate="0.5" line-rate="0.5" version="1.9" timestamp="1">
+  <sources>
+    <source>.</source>
+  </sources>
+  <packages>
+    <package name="demo" branch-rate="0.5" line-rate="0.5">
+      <classes>
+        <class name="module" filename="src/module.py" branch-rate="0.5" line-rate="0.5">
+          <methods>
+            <method name="covered_method" signature="()" line-rate="1.0" branch-rate="0.0">
+              <lines>
+                <line number="10" hits="1" branch="false" />
+              </lines>
+            </method>
+            <method name="later_covered_method" signature="()" line-rate="0.0" branch-rate="0.0">
+              <lines>
+                <line number="11" hits="0" branch="true" condition-coverage="50% (1/2)" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="10" hits="1" branch="false" />
+            <line number="11" hits="0" branch="true" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="0" type="jump" coverage="100%" />
+                <condition number="1" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+          </lines>
+        </class>
+      </classes>
+    </package>
+  </packages>
+</coverage>

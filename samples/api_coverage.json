@@ -1,0 +1,15 @@
+﻿{
+  "summary": {
+    "covered": 14,
+    "total": 18,
+    "rate": 0.777778,
+    "description": "Demo API surface coverage imported alongside Cobertura results"
+  },
+  "files": {
+    "Main.java": {"covered": 2, "total": 2, "rate": 1.0},
+    "search/BinarySearch.java": {"covered": 3, "total": 4, "rate": 0.75},
+    "search/LinearSearch.java": {"covered": 2, "total": 4, "rate": 0.5},
+    "dummy/dummy.py": {"covered": 3, "total": 4, "rate": 0.75},
+    "dummy/dummy2.py": {"covered": 4, "total": 4, "rate": 1.0}
+  }
+}

@@ -1,0 +1,30 @@
+﻿[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "positive-coverage-pipeline"
+version = "0.2.0"
+description = "Cobertura merge pipeline and local dashboard service"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1.0",
+  "uvicorn[standard]>=0.30,<1.0",
+  "python-multipart>=0.0.9,<1.0",
+  "psycopg[binary]>=3.2,<4.0"
+]
+
+[project.scripts]
+generic-coverage = "generic_coverage.cli:main"
+generic-coverage-api = "generic_coverage.service.main:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

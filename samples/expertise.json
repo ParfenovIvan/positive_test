@@ -1,0 +1,16 @@
+﻿{
+  "summary": {
+    "covered": 9,
+    "total": 12,
+    "rate": 0.75,
+    "description": "Demo expertise coverage: components with assigned domain experts"
+  },
+  "files": {
+    "Main.java": {"covered": 1, "total": 1, "rate": 1.0},
+    "search/BinarySearch.java": {"covered": 2, "total": 3, "rate": 0.666667},
+    "search/LinearSearch.java": {"covered": 1, "total": 2, "rate": 0.5},
+    "dummy/dummy.py": {"covered": 2, "total": 2, "rate": 1.0},
+    "dummy/dummy3.py": {"covered": 0, "total": 1, "rate": 0.0},
+    "dummy/dummy4.py": {"covered": 0, "total": 1, "rate": 0.0}
+  }
+}
